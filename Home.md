@@ -4,26 +4,26 @@ Arkadiusz mamala Emerging Tedchnologies Project
 This project was developed by Arkadiusz Mamala usnig resources such as 
 
 ### Jupyter notebook
-  **https://machinelearningmastery.com/keras-functional-api-deep-learning/
-  **https://www.tensorflow.org/guide/keras/functional
-  **https://keras.io/getting-started/functional-api-guide/
-  **https://keras.io/models/about-keras-models/
-  **https://www.sitepoint.com/keras-digit-recognition-tutorial/
+  #### https://machinelearningmastery.com/keras-functional-api-deep-learning/
+  #### https://www.tensorflow.org/guide/keras/functional
+  #### https://keras.io/getting-started/functional-api-guide/
+  #### https://keras.io/models/about-keras-models/
+  #### https://www.sitepoint.com/keras-digit-recognition-tutorial/
 
 ### Flask
-  **http://www.compjour.org/lessons/flask-single-page/serving-simple-html-response/
-  **https://code-maven.com/using-templates-in-flask
-  **https://palletsprojects.com/p/flask/
-  **https://api.jquery.com/category/events/mouse-events/
-  **https://stackoverflow.com/questions/13198131/how-to-save-an-html5-canvas-as-an-image-on-a-server/13198699#13198699
-  **https://github.com/pallets/flask
+  #### http://www.compjour.org/lessons/flask-single-page/serving-simple-html-response/
+  #### https://code-maven.com/using-templates-in-flask
+  #### https://palletsprojects.com/p/flask/
+  #### https://api.jquery.com/category/events/mouse-events/
+  #### https://stackoverflow.com/questions/13198131/how-to-save-an-html5-canvas-as-an-image-on-a-server/13198699#13198699
+  #### https://github.com/pallets/flask
   
 ### Canvas
-  **https://www.w3schools.com/html/html5_canvas.asp
-  **https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
+  #### https://www.w3schools.com/html/html5_canvas.asp
+  #### https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
   
 ### Other
-  **https://www.python.org/
+  #### https://www.python.org/
   
   
 ### Error
